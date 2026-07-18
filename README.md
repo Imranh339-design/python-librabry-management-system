@@ -1,1 +1,1 @@
-# python-librabry-management-system
+# python-library-management-system
